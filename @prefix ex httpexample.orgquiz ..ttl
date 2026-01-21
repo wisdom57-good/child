@@ -1,0 +1,78 @@
+@prefix ex: <http://example.org/quiz/> .
+@prefix schema: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:QuizBagChild a schema:Quiz ;
+    schema:name "가방 들어주는 아이 독서 퀴즈" ;
+    schema:educationalLevel "초등학교 4학년" ;
+    schema:about "도서 가방 들어주는 아이" .
+
+# 퀴즈 1
+ex:Question1 a schema:Question ;
+    schema:questionNumber 1 ;
+    schema:text "주인공 석우가 장애를 가진 친구 영택이의 가방을 들어주게 된 계기는 무엇인가요?" ;
+    ex:answerOption [
+        ex:optionText "선생님의 부탁으로 인해서" ;
+        ex:isCorrect true ;
+        ex:rationale "담임 선생님께서 영택이와 집이 같은 방향인 석우에게 가방을 들어달라고 부탁하셨기 때문입니다."
+    ] , [
+        ex:optionText "석우가 먼저 스스로 하겠다고 해서" ;
+        ex:isCorrect false ;
+        ex:rationale "처음에는 석우의 자발적인 선택보다는 선생님의 권유로 시작되었습니다."
+    ] .
+
+# 퀴즈 2
+ex:Question2 a schema:Question ;
+    schema:questionNumber 2 ;
+    schema:text "석우가 영택이의 가방을 들어주면서 가장 힘들었던 점이나 고민은 무엇이었나요?" ;
+    ex:answerOption [
+        ex:optionText "가방이 너무 무거워서 어깨가 아픈 것" ;
+        ex:isCorrect false ;
+        ex:rationale "육체적인 힘듦보다 친구들의 시선과 놀림이 더 큰 고민이었습니다."
+    ] , [
+        ex:optionText "친구들이 '가방 셔틀'이라며 놀리는 시선" ;
+        ex:isCorrect true ;
+        ex:rationale "주변 친구들이 석우를 돕는 아이가 아닌 부림을 당하는 아이로 오해하고 놀리는 것에 상처를 받았습니다."
+    ] .
+
+# 퀴즈 3
+ex:Question3 a schema:Question ;
+    schema:questionNumber 3 ;
+    schema:text "영택이가 석우에게 미안하고 고마운 마음을 담아 건네준 선물은 무엇인가요?" ;
+    ex:answerOption [
+        ex:optionText "직접 그린 그림" ;
+        ex:isCorrect false ;
+        ex:rationale "그림이 아니라 영택이가 아끼던 학용품을 주었습니다."
+    ] , [
+        ex:optionText "사탕과 깎아 놓은 연필" ;
+        ex:isCorrect true ;
+        ex:rationale "영택이는 자신의 고마운 마음을 표현하기 위해 정성껏 깎은 연필과 간식을 석우에게 주었습니다."
+    ] .
+
+# 퀴즈 4
+ex:Question4 a schema:Question ;
+    schema:questionNumber 4 ;
+    schema:text "석우가 영택이의 가방을 들어주며 받은 '모범상'에 대해 석우는 어떻게 느꼈나요?" ;
+    ex:answerOption [
+        ex:optionText "진심으로 기쁘고 자랑스러웠다" ;
+        ex:isCorrect false ;
+        ex:rationale "오히려 영택이에게 미안한 마음이 들어 마음껏 기뻐하지 못했습니다."
+    ] , [
+        ex:optionText "영택이에게 미안하고 부끄러운 마음이 들었다" ;
+        ex:isCorrect true ;
+        ex:rationale "자신은 억지로 도와준 부분도 있다고 생각했기에 영택이 앞에서 상을 받는 것을 미안해했습니다."
+    ] .
+
+# 퀴즈 5
+ex:Question5 a schema:Question ;
+    schema:questionNumber 5 ;
+    schema:text "이 책이 우리에게 주는 가장 중요한 교훈은 무엇일까요?" ;
+    ex:answerOption [
+        ex:optionText "장애를 가진 친구도 우리와 똑같은 친구이며 진정한 배려가 필요하다" ;
+        ex:isCorrect true ;
+        ex:rationale "단순히 도와주는 것을 넘어 서로를 이해하고 마음을 나누는 친구 관계의 중요성을 보여줍니다."
+    ] , [
+        ex:optionText "선생님 말씀을 잘 들어야 상을 받을 수 있다" ;
+        ex:isCorrect false ;
+        ex:rationale "상보다 중요한 것은 타인을 향한 진심 어린 마음과 공감입니다."
+    ] .

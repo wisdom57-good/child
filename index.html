@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가방 들어주는 아이 - 독서 퀴즈</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Gothic:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎒 가방 들어주는 아이</h1>
+            <p>신나는 독서 퀴즈 타임!</p>
+        </header>
+
+        <main id="quiz-container">
+            <div id="start-screen" class="card">
+                <h2>반가워요! 👋</h2>
+                <p>책 내용을 얼마나 잘 기억하고 있나요?<br>퀴즈를 통해 확인해봐요!</p>
+                <button id="start-btn" class="primary-btn">퀴즈 시작하기</button>
+            </div>
+
+            <div id="question-screen" class="card hidden">
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                <div class="question-header">
+                    <span id="question-number">문제 1</span>
+                </div>
+                <h2 id="question-text">질문 내용이 여기에 표시됩니다.</h2>
+                <div id="options-container" class="options-grid">
+                    <!-- Options will be generated here -->
+                </div>
+            </div>
+
+            <div id="result-screen" class="card hidden">
+                <h2>퀴즈 완료! 🎉</h2>
+                <div class="score-display">
+                    <span id="final-score">0</span> / <span id="total-questions">5</span>
+                </div>
+                <p id="result-message">정말 멋져요!</p>
+                <button id="restart-btn" class="secondary-btn">다시 하기</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2026 즐거운 독서 교실</p>
+        </footer>
+    </div>
+
+    <!-- Feedback Modal -->
+    <div id="feedback-modal" class="modal hidden">
+        <div class="modal-content">
+            <div id="feedback-icon" class="feedback-icon"></div>
+            <h3 id="feedback-title">정답입니다!</h3>
+            <p id="feedback-text">설명 내용이 여기에 표시됩니다.</p>
+            <button id="next-btn" class="primary-btn">다음 문제로</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
